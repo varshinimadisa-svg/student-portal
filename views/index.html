@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Portal</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎓 Student Information Portal</h1>
+</header>
+
+<main>
+
+    <div class="top-bar">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="🔍 Search Student..."
+            onkeyup="searchStudent()"
+        >
+
+        <h3>Total Students :
+            <span id="count">0</span>
+        </h3>
+
+    </div>
+
+    <h2>Add Student</h2>
+
+    <input type="hidden" id="studentId">
+
+    <form id="studentForm">
+
+        <input type="text" id="name" placeholder="Student Name" required>
+
+        <input type="text" id="rollNo" placeholder="Roll Number" required>
+
+        <input type="text" id="department" placeholder="Department" required>
+
+        <input type="number" id="year" placeholder="Year" required>
+
+        <input type="email" id="email" placeholder="Email" required>
+
+        <input type="text" id="phone" placeholder="Phone Number" required>
+
+        <button type="submit">
+            Save Student
+        </button>
+
+        <button
+            type="reset"
+            class="clear-btn">
+            Clear
+        </button>
+
+    </form>
+
+    <hr>
+
+    <h2>Student Records</h2>
+
+    <table>
+
+        <thead>
+
+        <tr>
+
+            <th>Name</th>
+            <th>Roll No</th>
+            <th>Department</th>
+            <th>Year</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Actions</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody id="studentTable">
+
+        </tbody>
+
+    </table>
+
+</main>
+
+<script src="/js/script.js"></script>
+
+</body>
+</html>

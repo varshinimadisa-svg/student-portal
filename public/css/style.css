@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+header{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:35px;
+}
+
+main{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.top-bar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    gap:20px;
+}
+
+.top-bar input{
+    width:300px;
+}
+
+.top-bar h3{
+    color:#2c3e50;
+}
+
+h2{
+    margin-bottom:15px;
+    color:#2c3e50;
+}
+
+form{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    margin-bottom:25px;
+}
+
+input{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+button{
+    padding:12px;
+    border:none;
+    border-radius:5px;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button[type="submit"]{
+    background:#3498db;
+}
+
+button[type="submit"]:hover{
+    background:#2980b9;
+}
+
+.clear-btn{
+    background:#7f8c8d;
+}
+
+.clear-btn:hover{
+    background:#616a6b;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table th{
+    background:#2c3e50;
+    color:white;
+    padding:12px;
+}
+
+table td{
+    border:1px solid #ddd;
+    padding:10px;
+    text-align:center;
+}
+
+table tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+.update-btn{
+    background:#27ae60;
+    margin-right:5px;
+    padding:8px 12px;
+}
+
+.update-btn:hover{
+    background:#1e8449;
+}
+
+.delete-btn{
+    background:#e74c3c;
+    padding:8px 12px;
+}
+
+.delete-btn:hover{
+    background:#c0392b;
+}
+
+hr{
+    margin:25px 0;
+}
+
+@media(max-width:768px){
+
+    .top-bar{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .top-bar input{
+        width:100%;
+    }
+
+    form{
+        grid-template-columns:1fr;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+    }
+
+}
